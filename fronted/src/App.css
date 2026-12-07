@@ -1,0 +1,487 @@
+
+/* =================================
+   ARJUN HOTEL - COMPLETE CSS
+================================= */
+
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #151515;
+  color: #ffffff;
+}
+
+.app {
+  width: 100%;
+  overflow: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.section {
+  padding: 90px 8%;
+  text-align: center;
+}
+
+.section-label {
+  color: #d6a84f;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+/* =================================
+   NAVBAR
+================================= */
+
+.navbar {
+  width: 100%;
+  min-height: 80px;
+  padding: 15px 8%;
+  background: #101010;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid #383027;
+}
+
+.logo {
+  color: #d6a84f;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #eeeeee;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #d6a84f;
+}
+
+.nav-button {
+  background: #d6a84f;
+  color: #111111;
+  padding: 12px 22px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-button:hover {
+  background: #ffffff;
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  padding: 80px 8%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.92),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4")
+    center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 650px;
+  text-align: left;
+}
+
+.hero h1 {
+  font-size: 58px;
+  line-height: 1.15;
+  margin-bottom: 25px;
+  color: #ffffff;
+}
+
+.hero-content > p:not(.section-label) {
+  color: #dddddd;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.main-button {
+  display: inline-block;
+  background: #d6a84f;
+  color: #111111;
+  padding: 15px 28px;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.main-button:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+.hero-location {
+  margin-top: 25px;
+  color: #d6a84f !important;
+  font-size: 14px !important;
+}
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+.about {
+  background: #1c1c1c;
+}
+
+.about-description {
+  max-width: 750px;
+  margin: 0 auto;
+  color: #bbbbbb;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.about-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 50px;
+}
+
+.about-features div {
+  background: #252525;
+  border: 1px solid #51432b;
+  padding: 35px 20px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.about-features div:hover {
+  transform: translateY(-6px);
+  border-color: #d6a84f;
+}
+
+.about-features span {
+  font-size: 35px;
+}
+
+.about-features h3 {
+  color: #d6a84f;
+  margin: 18px 0 10px;
+}
+
+.about-features p {
+  color: #aaaaaa;
+  font-size: 14px;
+}
+
+/* =================================
+   MENU SECTION
+================================= */
+
+.menu {
+  background: #151515;
+}
+
+.menu-description,
+.gallery-description {
+  color: #aaaaaa;
+  margin-bottom: 20px;
+  line-height: 1.7;
+}
+
+.price-menu {
+  max-width: 750px;
+  margin: 40px auto 0;
+  background: #252525;
+  border: 1px solid #6d5732;
+  border-radius: 10px;
+  padding: 30px;
+  text-align: left;
+}
+
+.menu-heading,
+.price-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.menu-heading {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #5a482b;
+  color: #d6a84f;
+}
+
+.menu-heading h3 {
+  font-size: 20px;
+}
+
+.menu-heading span {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.price-item {
+  padding: 22px 0;
+  border-bottom: 1px solid #444444;
+}
+
+.price-item h4 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.price-item p {
+  color: #aaaaaa;
+  font-size: 13px;
+}
+
+.price-item strong {
+  color: #d6a84f;
+  font-size: 19px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.extra-note {
+  color: #aaaaaa;
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+/* =================================
+   GALLERY SECTION
+================================= */
+
+.gallery {
+  background: #1c1c1c;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.gallery-placeholder {
+  min-height: 220px;
+  background: #292929;
+  border: 1px solid #51432b;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.gallery-placeholder:hover {
+  border-color: #d6a84f;
+  transform: translateY(-5px);
+}
+
+.gallery-placeholder span {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.gallery-placeholder p {
+  color: #d6a84f;
+  font-weight: bold;
+}
+
+/* =================================
+   CONTACT SECTION
+================================= */
+
+.contact {
+  background: #151515;
+}
+
+.contact-details {
+  max-width: 550px;
+  margin: 35px auto 0;
+  background: #252525;
+  border: 1px solid #6d5732;
+  border-radius: 10px;
+  padding: 40px 25px;
+}
+
+.contact-details h3 {
+  font-size: 25px;
+  color: #d6a84f;
+  margin-bottom: 20px;
+}
+
+.contact-details p {
+  color: #cccccc;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+  background: #0d0d0d;
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 1px solid #51432b;
+}
+
+.footer h3 {
+  color: #d6a84f;
+  font-size: 23px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  color: #999999;
+  font-size: 13px;
+  margin-top: 10px;
+  line-height: 1.7;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 600px) {
+  .section {
+    padding: 65px 6%;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .navbar {
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px 10px;
+  }
+
+  .logo {
+    font-size: 23px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .hero {
+    min-height: 520px;
+    padding: 60px 6%;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero-content > p:not(.section-label) {
+    font-size: 15px;
+  }
+
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .price-menu {
+    padding: 18px;
+  }
+
+  .menu-heading h3 {
+    font-size: 16px;
+  }
+
+  .price-item h4 {
+    font-size: 15px;
+  }
+
+  .price-item p {
+    font-size: 12px;
+  }
+
+  .price-item strong {
+    font-size: 15px;
+  }
+
+  .contact-details {
+    padding: 30px 15px;
+  }
+}
